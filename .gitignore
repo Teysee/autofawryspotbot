@@ -1,0 +1,10 @@
+.env
+runtime_settings.json
+screenshots/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.idea/
+.vscode/
